@@ -1,0 +1,36 @@
+Order_ID,Date,Customer_ID,Product_ID,Product_Name,Category,Sub_Category,Quantity_Sold,Unit_Cost,Unit_Selling_Price,Payment_Method
+ORD1001,2026-04-01,CUST-902,PRD-101,Pro Wireless Mouse,Electronics,Accessories,5,15.00,39.99,Card
+ORD1002,2026-04-03,CUST-304,PRD-102,Mechanical Keyboard,Electronics,Accessories,2,45.00,99.99,UPI
+ORD1003,2026-04-05,CUST-902,PRD-103,Ergonomic Office Chair,Furniture,Chairs,1,120.00,249.99,Card
+ORD1004,2026-04-10,CUST-501,PRD-104,Double-Wall Glass Mug,Office Supplies,Kitchen,10,4.50,12.50,Cash
+ORD1005,2026-04-12,CUST-108,PRD-105,LED Desk Lamp,Office Supplies,Lighting,4,12.00,29.99,UPI
+ORD1006,2026-04-15,CUST-304,PRD-101,Pro Wireless Mouse,Electronics,Accessories,1,15.00,39.99,UPI
+ORD1007,2026-04-18,CUST-705,PRD-106,Noise Cancelling Headphone,Electronics,Audio,2,80.00,199.99,Card
+ORD1008,2026-04-20,CUST-108,PRD-107,USB-C Hub Multiport,Electronics,Accessories,6,10.00,24.99,Cash
+ORD1009,2026-04-25,CUST-501,PRD-108,Leather Notebook A5,Office Supplies,Stationery,12,3.00,9.99,UPI
+ORD1010,2026-04-28,CUST-902,PRD-106,Noise Cancelling Headphone,Electronics,Audio,1,80.00,199.99,Card
+ORD1011,2026-05-02,CUST-211,PRD-109,Standing Desk Pro,Furniture,Desks,1,250.00,499.99,Card
+ORD1012,2026-05-05,CUST-402,PRD-110,Gel Ink Pen Pack 10x,Office Supplies,Stationery,20,1.50,5.99,Cash
+ORD1013,2026-05-08,CUST-211,PRD-102,Mechanical Keyboard,Electronics,Accessories,3,45.00,99.99,UPI
+ORD1014,2026-05-12,CUST-304,PRD-111,Portable SSD 1TB,Electronics,Storage,2,55.00,119.99,Card
+ORD1015,2026-05-15,CUST-601,PRD-112,Recycled Paper Ream,Office Supplies,Stationery,15,2.50,7.99,UPI
+ORD1016,2026-05-19,CUST-108,PRD-104,Double-Wall Glass Mug,Office Supplies,Kitchen,3,4.50,12.50,UPI
+ORD1017,2026-05-22,CUST-705,PRD-113,Bluetooth Conference Speaker,Electronics,Audio,1,60.00,149.99,Card
+ORD1018,2026-05-25,CUST-802,PRD-114,Metal Monitor Stand,Office Supplies,Accessories,4,14.00,34.99,UPI
+ORD1019,2026-05-28,CUST-402,PRD-108,Leather Notebook A5,Office Supplies,Stationery,8,3.00,9.99,Card
+ORD1020,2026-05-30,CUST-902,PRD-101,Pro Wireless Mouse,Electronics,Accessories,3,15.00,39.99,Card
+ORD1021,2026-06-02,CUST-304,PRD-105,LED Desk Lamp,Office Supplies,Lighting,2,12.00,29.99,UPI
+ORD1022,2026-06-05,CUST-802,PRD-109,Standing Desk Pro,Furniture,Desks,1,250.00,499.99,Card
+ORD1023,2026-06-08,CUST-501,PRD-106,Noise Cancelling Headphone,Electronics,Audio,1,80.00,199.99,Card
+ORD1024,2026-06-12,CUST-601,PRD-115,Vertical Laptop Dock,Office Supplies,Accessories,5,18.00,39.99,UPI
+ORD1025,2026-06-15,CUST-705,PRD-103,Ergonomic Office Chair,Furniture,Chairs,2,120.00,249.99,Card
+ORD1026,2026-06-18,CUST-211,PRD-111,Portable SSD 1TB,Electronics,Storage,5,55.00,119.99,UPI
+ORD1027,2026-06-21,CUST-108,PRD-107,USB-C Hub Multiport,Electronics,Accessories,8,10.00,24.99,Card
+ORD1028,2026-06-24,CUST-902,PRD-110,Gel Ink Pen Pack 10x,Office Supplies,Stationery,12,1.50,5.99,Card
+ORD1029,2026-06-26,CUST-304,PRD-114,Metal Monitor Stand,Office Supplies,Accessories,3,14.00,34.99,UPI
+ORD1030,2026-06-29,CUST-501,PRD-112,Recycled Paper Ream,Office Supplies,Stationery,10,2.50,7.99,Cash
+ORD1031,2026-07-01,CUST-402,PRD-101,Pro Wireless Mouse,Electronics,Accessories,4,15.00,39.99,Card
+ORD1032,2026-07-02,CUST-705,PRD-106,Noise Cancelling Headphone,Electronics,Audio,3,80.00,199.99,UPI
+ORD1033,2026-07-03,CUST-802,PRD-105,LED Desk Lamp,Office Supplies,Lighting,10,12.00,29.99,UPI
+ORD1034,2026-07-03,CUST-211,PRD-109,Standing Desk Pro,Furniture,Desks,2,250.00,499.99,Card
+ORD1035,2026-07-04,CUST-108,PRD-103,Ergonomic Office Chair,Furniture,Chairs,1,120.00,249.99,UPI

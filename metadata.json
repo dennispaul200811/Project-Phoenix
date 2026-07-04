@@ -1,0 +1,6 @@
+{
+  "name": "Phoenix BI",
+  "description": "An enterprise-grade Data Analytics & Business Intelligence (BI) Dashboard designed for small-to-medium businesses (SMBs).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
